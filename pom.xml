@@ -115,6 +115,12 @@
 		</dependency>
 
 		<dependency>
+			<groupId>com.microsoft.playwright</groupId>
+			<artifactId>playwright</artifactId>
+			<version>1.65.1</version>
+		</dependency>
+
+		<dependency>
 			<groupId>in.virit</groupId>
 			<artifactId>mopo</artifactId>
 			<version>0.0.7</version>
